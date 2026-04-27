@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+model/phishing_classifier.pkl
+venv/
+*.egg-info/

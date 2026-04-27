@@ -1,0 +1,23 @@
+Phishing Email Classifier — Model Metadata
+==========================================
+Saved         : 2026-04-26 20:13:21
+Best model    : Logistic Regression
+F1 Score      : 0.9548
+Recall        : 0.9610
+Precision     : 0.9487
+Accuracy      : 0.9643
+Training size : 14,907 emails
+Test size     : 3,727 emails
+Dataset       : Phishing Email Detection (subhajournal) — Kaggle
+Domain        : Finance cybersecurity — phishing detection
+
+Usage:
+  import joblib
+  model = joblib.load('phishing_classifier.pkl')
+  prediction = model.predict([clean_email_text])
+
+Next steps for production deployment:
+  - Wrap classify_email() as a REST API endpoint (Flask/FastAPI)
+  - Integrate with email gateway (Postfix milter or Microsoft 365 connector)
+  - Feed results into SOC ticketing system (ServiceNow, Jira) automatically
+  - Retrain monthly on new phishing samples from threat intelligence feeds
