@@ -2,7 +2,9 @@
 
 A full-stack, enterprise-grade machine learning application designed for Security Operations Centers (SOC) in financial institutions. It classifies phishing emails, extracts Indicators of Compromise (IOCs), and simulates a Security Orchestration, Automation, and Response (SOAR) pipeline.
 
-![PhishGuard Demo](screenshot.png)
+![PhishGuard Demo]
+<img width="3834" height="1722" alt="image" src="https://github.com/user-attachments/assets/4490bef1-5c5f-48db-a5f7-12eb3b6da4e9" />
+
 
 ## Tech Stack
 - **Backend:** Flask, scikit-learn, joblib, NLTK, Flask-Limiter, Flask-SQLAlchemy, python-dotenv
